@@ -1,0 +1,36 @@
+Multi-Marketplace Listing Publisher — dashboard (2026-11-26)
+============================================================
+Total listings:       8
+Listed anywhere:      6
+Not listed anywhere:  2
+Stale drafts (>30d):  1
+Alerts:               1 critical, 1 warning, 2 info
+
+Listings per channel:
+  - eBay                   3
+  - Etsy                   1
+  - Facebook Marketplace   2
+  - Depop                  1
+  - Mercari                1
+  - Poshmark               2
+  - Vinted                 0
+
+Coverage gaps (channels each listing is missing):
+  - BOOKSHELF-WOOD-OAK   missing: eBay, Etsy, Facebook Marketplace, Depop, Mercari, Poshmark, Vinted
+  - DENIM-JACKET-88      missing: eBay, Etsy, Facebook Marketplace, Mercari, Vinted
+  - EARBUDS-AIR-PRO      missing: Etsy, Depop, Poshmark, Vinted
+  - HANDBAG-LEATHER-TOTE missing: Etsy, Facebook Marketplace, Depop, Mercari, Vinted
+  - KEYBOARD-MECH-65     missing: eBay, Etsy, Facebook Marketplace, Depop, Mercari, Poshmark, Vinted
+  - LENS-DSLR-50MM       missing: Etsy, Facebook Marketplace, Depop, Mercari, Poshmark, Vinted
+  - MUG-CERAMIC-HAND     missing: eBay, Facebook Marketplace, Depop, Mercari, Poshmark, Vinted
+  - SHOES-RUN-10         missing: eBay, Etsy, Depop, Mercari, Poshmark, Vinted
+
+Alerts:
+  [CRITICAL] BOOKSHELF-WOOD-OAK: BOOKSHELF-WOOD-OAK has no photos.
+           -> Add photos before publishing anywhere.
+  [WARNING]  BOOKSHELF-WOOD-OAK: BOOKSHELF-WOOD-OAK is a stale draft — not updated in 45 days.
+           -> Update it or delete it so it stops cluttering the dashboard.
+  [INFO]     BOOKSHELF-WOOD-OAK: BOOKSHELF-WOOD-OAK is not listed on any channel yet.
+           -> Run `export` to build its publish pack.
+  [INFO]     KEYBOARD-MECH-65: KEYBOARD-MECH-65 is not listed on any channel yet.
+           -> Run `export` to build its publish pack.
